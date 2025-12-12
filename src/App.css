@@ -1,0 +1,82 @@
+.header{
+  background: linear-gradient(90deg,#fff 0%, #f8fafc 100%);
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+  position: sticky;
+  top:0;
+  z-index: 50;
+}
+.header-inner{
+  max-width:900px;
+  margin:0 auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:12px 16px;
+}
+.brand{
+  font-weight:700;
+  font-size:18px;
+  color:var(--primary);
+}
+nav .navlink{
+  margin-left:12px;
+  padding:8px 10px;
+  border-radius:8px;
+  color:var(--muted);
+}
+nav .navlink.active{
+  background: rgba(37,99,235,0.12);
+  color:var(--primary);
+  font-weight:600;
+}
+
+.app-container{min-height:100vh;display:flex;flex-direction:column}
+.main-content{max-width:900px;margin:28px auto;padding:0 16px;flex:1}
+
+.page-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.page h1{margin:0}
+.controls{display:flex;gap:8px;align-items:center}
+.search-input{
+  padding:8px 10px;border-radius:8px;border:1px solid rgba(0,0,0,0.08);min-width:220px;
+}
+
+.card{
+  background:var(--card);
+  padding:16px;
+  border-radius:var(--radius);
+  box-shadow: 0 6px 18px rgba(13, 38, 59, 0.04);
+}
+
+.form label{display:block;margin-bottom:10px;font-size:14px;color:var(--muted)}
+.form input, .form textarea{
+  width:100%;padding:8px;border-radius:8px;border:1px solid rgba(0,0,0,0.08);margin-top:6px;
+}
+.form-actions{display:flex;gap:8px;margin-top:12px}
+.btn{
+  padding:8px 12px;border-radius:8px;border:1px solid rgba(0,0,0,0.08);background:transparent;cursor:pointer;
+}
+.btn.primary{
+  background:var(--primary);color:white;border-color:transparent;
+}
+.btn.danger{background:var(--danger);color:white;border-color:transparent}
+.btn.small{padding:6px 8px;font-size:13px}
+
+.post-list{display:flex;flex-direction:column;gap:12px}
+.post-item{display:flex;align-items:center;justify-content:space-between;padding:12px}
+.post-title{margin:0 0 6px 0}
+.post-meta{font-size:13px;color:var(--muted);margin-bottom:8px}
+.post-snippet{margin:0;color:#333}
+
+.empty{padding:24px;text-align:center;color:var(--muted)}
+.meta{font-size:13px;color:var(--muted);margin-bottom:8px}
+.actions{display:flex;gap:8px;margin-top:14px}
+
+/* responsive */
+@media (max-width:640px){
+  .header-inner{padding:10px}
+  .main-content{padding:0 12px}
+  .page-header{flex-direction:column;align-items:flex-start;gap:8px}
+  .controls{width:100%}
+  .search-input{width:100%}
+  .post-item{flex-direction:column;align-items:flex-start;gap:10px}
+}
